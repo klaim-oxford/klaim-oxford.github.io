@@ -10,4 +10,4 @@ Add DeepMedic to Open source if KK still maintains that.
 
 For Join Us add post doc route options/info.
 
-The publications search doesn't currently work.
+The publications list is currently including KKs publications pre lab - dont know if he wants that or not.
