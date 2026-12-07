@@ -7,3 +7,5 @@ Everyone to do their own profiles: add link to their own website if they want an
 Make the research section less waffly. 
 
 Add DeepMedic to Open source if KK still maintains that.
+
+For Join Us add post doc route options/info.
