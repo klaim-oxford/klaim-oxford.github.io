@@ -9,3 +9,5 @@ Make the research section less waffly.
 Add DeepMedic to Open source if KK still maintains that.
 
 For Join Us add post doc route options/info.
+
+The publications search doesn't currently work.
