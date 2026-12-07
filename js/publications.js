@@ -17,6 +17,7 @@
       var textOk = !query || text.indexOf(query) !== -1;
       var visible = yearOk && textOk;
       item.hidden = !visible;
+      item.classList.toggle("is-hidden", !visible);
       if (visible) shown += 1;
     });
     if (count) {
