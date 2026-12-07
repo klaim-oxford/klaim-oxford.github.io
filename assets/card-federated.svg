@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="400" fill="#101826"/>
+  <g fill="#1e3a5f" opacity="0.35">
+    <circle cx="120" cy="80" r="3"/><circle cx="200" cy="140" r="2"/><circle cx="480" cy="90" r="2.5"/><circle cx="540" cy="200" r="2"/><circle cx="90" cy="260" r="2"/>
+  </g>
+  <g stroke="#67e8f9" stroke-width="2" fill="none" opacity="0.85">
+    <path d="M160 250 C240 180 280 160 320 150" stroke-dasharray="5 6"/>
+    <path d="M480 250 C400 180 360 160 320 150" stroke-dasharray="5 6"/>
+    <path d="M320 300 C320 230 320 190 320 150" stroke-dasharray="5 6"/>
+  </g>
+  <g fill="#38bdf8">
+    <path d="M130 250 h60 v70 h-60z"/><path d="M145 230 h30 v20 h-30z"/>
+    <path d="M450 250 h60 v70 h-60z"/><path d="M465 230 h30 v20 h-30z"/>
+    <path d="M290 300 h60 v55 h-60z"/><path d="M305 282 h30 v18 h-30z"/>
+  </g>
+  <ellipse cx="320" cy="132" rx="54" ry="32" fill="#1e293b" stroke="#c4b5fd" stroke-width="3"/>
+  <circle cx="320" cy="132" r="8" fill="#e9d5ff"/>
+  <circle cx="304" cy="126" r="4" fill="#f9a8d4"/>
+  <circle cx="336" cy="126" r="4" fill="#67e8f9"/>
+</svg>

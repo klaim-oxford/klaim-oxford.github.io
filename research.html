@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research · KLAIM</title>
+  
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="brand-lockup">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/klaim-mark.png" alt="">
+        <span class="brand-name">
+          <span>Kamnitsas Lab</span>
+          <span>for AI in Medicine</span>
+          <span>(KLAIM)</span>
+        </span>
+      </a>
+      <span class="brand-rule" aria-hidden="true"></span>
+      <span class="brand-uni">University of Oxford</span>
+    </div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Menu</span>
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <span class="uni-mobile">University of Oxford</span>
+      <a href="index.html">Home</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="people.html">People</a>
+        <a href="publications.html">Publications</a>
+        <a href="open-source.html">Open source</a>
+        <a href="news.html">News</a>
+        <a href="join.html">Join Us</a>
+    </nav>
+  </header>
+  <main id="main">
+
+  <article class="page">
+    <h1>Research</h1>
+    <div class="accent"></div>
+    <p class="intro">The lab develops machine-learning methods for medical image interpretation. On the IBME profile, that work has two aims: more reliable and transparent models, so the technology can be used more safely in real applications, and support for clinical research across tasks such as segmentation, detection and reconstruction, and across MRI, CT, mammography, X-ray and other modalities.</p>
+    <div class="blocks">
+      <section class="block" id="imaging">
+        <h2>Medical image analysis</h2>
+        <p>The group builds neural-network tools to detect and segment pathologies, including tumors and injuries, and tissues of interest. The modalities named on the profile include MR, CT, mammography and X-ray. The stated aim is to give clinical researchers tools for a range of tasks.</p>
+        <p>Among those tools, the profile says the group has developed and maintains DeepMedic, described there as an open-source, easy-to-use deep learning segmentation tool for clinical research. Neither that profile nor the klaim-oxford GitHub organisation gives a repository address, and the organisation lists no public repositories, so this site does not link one.</p>
+      </section>
+      <section class="block" id="reliability">
+        <h2>Reliable AI and uncertainty</h2>
+        <p>The profile says model performance can fall when data differ from the training set, a problem it calls distribution shift, and that heterogeneous data make this a challenge for safe deployment in medical imaging. The project on detecting failures of neural networks after deployment covers distribution-shift detection, uncertainty estimation, and out-of-distribution detection. The profile says it is supported by EPSRC.</p>
+        <p>Related lines named on the same page are corrupted inputs, unknown pathology, out-of-distribution inputs, and work on bias for fairer machine learning in healthcare, including domain adaptation and causality.</p>
+      </section>
+      <section class="block" id="federated">
+        <h2>Federated learning</h2>
+        <p>The group develops algorithms and optimisation methods for training neural networks on medical databases that stay at different institutions. The stated aim is international collaboration toward models that generalise better, while preserving the privacy of medical data. The profile says this project is supported by EPSRC.</p>
+      </section>
+      <section class="block" id="translation">
+        <h2>Clinical translation</h2>
+        <p>The public profile does not describe a separate clinical-translation programme, a deployed product, or a regulatory study. What it does describe is work aimed at safer use in real applications, tools for radiologists, clinicians and researchers, and one named clinical collaboration.</p>
+        <p>That collaboration is CENTER-TBI, an international effort to improve care for patients with traumatic brain injury. The profile says the group’s methods contribute to analysis of this pathology in MRI and CT, and to extracting insights about the disease.</p>
+      </section>
+      <section class="block" id="methods">
+        <h2>Methods named on the profile</h2>
+        <ul>
+          <li>Neural networks for image understanding and analysis.</li>
+          <li>Estimating uncertainty, or detecting when a prediction may fail.</li>
+          <li>Identifying and reducing bias, including domain adaptation and causality.</li>
+          <li>Learning from decentralised data, including federated learning.</li>
+          <li>Learning from unlabelled data, from multi-modal data, and related settings.</li>
+        </ul>
+        <p>The profile lists the research group as <a href="https://ibme.ox.ac.uk/research/biomedical-image-analysis/">Biomedical Image Analysis</a> at the Institute of Biomedical Engineering. That is a broader IBME group, not only this lab.</p>
+      </section>
+    </div>
+    <p class="source">Source: <a href="https://ibme.ox.ac.uk/person/konstantinos-kamnitsas/">Konstantinos Kamnitsas, IBME</a>. Wording here is a summary of that page, not a quote of it.</p>
+  </article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img class="footer-logo" src="assets/klaim-logo.png" alt="Kamnitsas Lab for AI in Medicine">
+      <div>
+        <p class="footer-name">Kamnitsas Lab for AI in Medicine (KLAIM)</p>
+        <p>Department of Engineering Science, University of Oxford</p>
+        <p><a href="mailto:konstantinos.kamnitsas@eng.ox.ac.uk">konstantinos.kamnitsas@eng.ox.ac.uk</a></p>
+        <p><a href="https://github.com/klaim-oxford">github.com/klaim-oxford</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="people.html">People</a>
+        <a href="publications.html">Publications</a>
+        <a href="open-source.html">Open source</a>
+        <a href="news.html">News</a>
+        <a href="join.html">Join Us</a>
+      </nav>
+      <p class="footer-note">Information on this site is taken from public University of Oxford and IBME pages, and from the public klaim-oxford GitHub organisation. It is not a substitute for those pages.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  
+</body>
+</html>
