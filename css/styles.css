@@ -422,7 +422,24 @@ h1, h2, h3 {
   color: #fff;
   font-weight: 700;
   background: linear-gradient(140deg, #f0b429, #e23d8f 55%, #6d28d9);
+  object-fit: cover;
+  flex-shrink: 0;
 }
+img.avatar {
+  display: block;
+  background: none;
+}
+.avatar-lg {
+  width: 112px;
+  height: 112px;
+}
+.profile-head {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 18px;
+  align-items: center;
+}
+.profile-head h1 { margin: 0; }
 .person-card h2, .pi-card h2 { font-size: 1.15rem; margin: 12px 0 4px; }
 .pi-card h2 { margin-top: 0; }
 .role { margin: 0; color: var(--purple); font-weight: 600; font-size: 0.92rem; }
