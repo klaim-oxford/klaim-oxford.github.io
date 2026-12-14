@@ -4,12 +4,112 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Harry Anthony · KLAIM</title>
-  
+
   <link rel="icon" href="../assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="../css/styles.css">
+
+  <style>
+    /* Profile photograph */
+    .profile-photo {
+      float: right;
+      width: 320px;
+      max-width: 40%;
+      height: auto;
+      margin: 0 0 20px 30px;
+      border-radius: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .profile-photo {
+        float: none;
+        display: block;
+        width: 250px;
+        max-width: 100%;
+        margin: 0 auto 25px;
+      }
+    }
+
+    /* Publications */
+    .publications {
+      clear: both;
+      margin-top: 35px;
+      --publication-button-bg: #334155;
+      --publication-button-hover: #1e293b;
+    }
+
+    .publications .publication {
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+    }
+
+    .publications .publication:last-child {
+      border-bottom: none;
+    }
+
+    .publications .publication-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.45;
+      margin-bottom: 5px;
+    }
+
+    .publications .publication-authors {
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    .publications .publication-venue {
+      font-size: 0.95rem;
+      font-style: italic;
+      margin-bottom: 4px;
+    }
+
+    .publications .publication-award {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #946200;
+      margin-bottom: 6px;
+    }
+
+    /* Solid-filled publication buttons */
+    .publications .publication-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .publications .publication-links a {
+      display: inline-block;
+      padding: 5px 13px;
+      border: 1px solid var(--publication-button-bg);
+      border-radius: 4px;
+      background-color: var(--publication-button-bg);
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: 500;
+      line-height: 1.5;
+      text-decoration: none;
+      transition: background-color 0.2s, border-color 0.2s;
+    }
+
+    .publications .publication-links a:hover,
+    .publications .publication-links a:focus-visible {
+      background-color: var(--publication-button-hover);
+      border-color: var(--publication-button-hover);
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .publications .publication-links a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: -4px;
+    }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="brand-lockup">
       <a class="brand" href="../index.html">
@@ -23,50 +123,248 @@
       <span class="brand-rule" aria-hidden="true"></span>
       <span class="brand-uni">University of Oxford</span>
     </div>
+
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       <span class="sr-only">Menu</span>
       <span></span><span></span><span></span>
     </button>
+
     <nav class="nav" id="site-nav" aria-label="Primary">
       <span class="uni-mobile">University of Oxford</span>
       <a href="../index.html">Home</a>
-        <a href="../research.html">Research</a>
-        <a href="../people.html" aria-current="page">People</a>
-        <a href="../publications.html">Publications</a>
-        <a href="../open-source.html">Open source</a>
-        <a href="../news.html">News</a>
-        <a href="../join.html">Join Us</a>
+      <a href="../research.html">Research</a>
+      <a href="../people.html" aria-current="page">People</a>
+      <a href="../publications.html">Publications</a>
+      <a href="../open-source.html">Open source</a>
+      <a href="../news.html">News</a>
+      <a href="../join.html">Join Us</a>
     </nav>
   </header>
+
   <main id="main">
+    <article class="page">
 
-  <article class="page">
-    <p class="kicker">DPhil student</p>
-    <h1>Harry Anthony</h1>
-    <div class="accent"></div>
-    <ul class="meta"><li>Department of Engineering Science, University of Oxford</li><li>College: St Catherine’s College</li><li>Supervisor: Professor Konstantinos Kamnitsas</li><li>Email: <a href="mailto:harry.anthony@eng.ox.ac.uk">harry.anthony@eng.ox.ac.uk</a></li><li><a href="https://scholar.google.com/citations?user=Qml3h9gAAAAJ&amp;hl=en">Google Scholar</a></li></ul>
-    
-    <div class="prose">
-        <p>Harry Anthony is a DPhil student at Oxford, supervised by Professor Konstantinos Kamnitsas. His IBME biography says his research in the IBME group is on the reliability of deep neural networks for medical imaging, with particular emphasis on out-of-distribution detection: recognising when an input differs from the training data. The page describes that as important for accuracy and safety, and says the aim is new methods for detecting those inputs as well as better medical-image analysis. Before the doctorate he took a first-class master’s degree in Physics at Imperial College London.</p>
-        <p>The research-interests section is about out-of-distribution detection and uncertainty quantification. It says networks can be unreliable on inputs unlike the training data, which matters because a wrong prediction can affect later decisions. The approaches he describes are detectors for pre-trained models, and new architectures and training methods for this problem, so a model can tell when it may be about to fail. His page calls that “failing gracefully”, and ties it to more robust networks for medical image analysis.</p>
-        <h2>Listed by his profile</h2>
-        <p>Research group: BioMedIA. The page does not link a group URL.</p>
-        <p>Key paper, as written on the page: Harry Anthony, Konstantinos Kamnitsas, “On the use of Mahalanobis distance for out-of-distribution detection with neural networks for medical imaging”, in Uncertainty for Safe Utilization of Machine Learning in Medical Imaging, UNSURE 2023, Lecture Notes in Computer Science, vol. 14291, Springer, Cham. No DOI is printed there.</p>
-        <p>Award: Best Paper Award at the UNSURE workshop at MICCAI 2023.</p>
-        </div>
-    <p class="source">Source: <a href="https://ibme.ox.ac.uk/person/harry-anthony/">IBME profile</a>. </p>
-  </article>
+      <p class="kicker">DPhil student</p>
+      <h1>Harry Anthony</h1>
+      <div class="accent"></div>
 
+      <!-- Profile photograph -->
+      <img class="profile-photo"
+           src="../assets/harry-anthony.jpg"
+           alt="Harry Anthony">
+
+      <!-- Personal and academic details -->
+      <ul class="meta">
+        <li>Department of Engineering Science, University of Oxford</li>
+        <li>College: St Catherine’s College</li>
+        <li>Supervisor: Professor Konstantinos Kamnitsas</li>
+        <li><a href="mailto:harry.anthony@eng.ox.ac.uk">Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=Qml3h9gAAAAJ&amp;hl=en">Google Scholar</a></li>
+        <li><a href="https://www.harryanthony.org/">Personal website</a></li>
+        <li><a href="https://github.com/HarryAnthony">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/harry-a-859b1a107/">LinkedIn</a></li>
+      </ul>
+
+      <!-- Biography and research information -->
+      <div class="prose">
+        <p>
+          Hello world! My name is Harry Anthony and I am a DPhil (PhD) student at the University of Oxford under the supervision of Professor Konstantinos Kamnitsas. As part of the IBME group, my research focuses on improving the reliability of deep neural networks in the field of medical imaging.
+        </p>
+
+        <p>
+          The focus of my DPhil research is on the field of out-of-distribution (OOD) detection. When training a neural network, we have a set of training images and corresponding labels which we call the training data. We use this to train a neural network on a task of interest, such as classifying diseases from an x-ray scan. Once the model is trained, it can be applied to images without labels during inference. Most of these Images will be from the same distribution as the training data, known as in-distribution, however the model may encounter inputs which differ significantly from the training data, known as out-of-distribution. Neural networks cannot be expected to give sensible predictions on OOD inputs, so we want to detect them to prevent erroneous predictions being used. This is a significant issue for AI in medical image analysis, as wrong predictions on OOD inputs could have serious implications for decisions made downstream.
+        </p>
+
+        <p>
+          Through my research, I aim to develop novel methods for deep learning algorithms to detect OOD inputs and improve the overall performance of medical imaging systems. I am passionate about applying my expertise to the field of medical imaging and am excited about the potential impact of my work on improving patient care and advancing the field.
+        </p>
+
+        <!-- Selected publications -->
+        <section class="publications" aria-labelledby="publications-heading">
+          <h2 id="publications-heading">Selected Publications</h2>
+          <p>
+            For a complete list of my publications, please see my
+            <a href="https://www.harryanthony.org/publications/">personal website</a>
+            or <a href="https://scholar.google.com/citations?user=Qml3h9gAAAAJ&amp;hl=en">Google Scholar</a> profile.
+          </p>
+
+          <!-- Invisible Gorilla Effect -->
+          <div class="publication">
+            <div class="publication-title">
+              The Invisible Gorilla Effect in Out-of-distribution Detection
+            </div>
+            <div class="publication-authors">
+              <strong>Harry Anthony</strong>, Ziyun Liang, Hermione Warr &amp; Konstantinos Kamnitsas
+            </div>
+            <div class="publication-venue">CVPR 2026</div>
+            <div class="publication-award">★ CVPR Highlight</div>
+            <div class="publication-links">
+              <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Anthony_The_Invisible_Gorilla_Effect_in_Out-of-distribution_Detection_CVPR_2026_paper.pdf"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Paper: The Invisible Gorilla Effect in Out-of-distribution Detection (opens in a new tab)">Paper</a>
+              <a href="https://github.com/HarryAnthony/Invisible_Gorilla_Effect"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Code: The Invisible Gorilla Effect in Out-of-distribution Detection (opens in a new tab)">Code</a>
+              <a href="https://www.harryanthony.org/docs/CVPR_conference_poster_Harry_Anthony_2026.pdf"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Poster: The Invisible Gorilla Effect in Out-of-distribution Detection (opens in a new tab)">Poster</a>
+              <a href="https://www.youtube.com/watch?v=DkVL_twut9M"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Presentation: The Invisible Gorilla Effect in Out-of-distribution Detection (opens in a new tab)">Presentation</a>
+            </div>
+          </div>
+
+          <!-- You Point, I Learn -->
+          <div class="publication">
+            <div class="publication-title">
+              You Point, I Learn: Online Adaptation of Interactive Segmentation Models for Handling Distribution Shifts in Medical Imaging
+            </div>
+            <div class="publication-authors">
+              Wentian Xu, Ziyun Liang, <strong>Harry Anthony</strong>, Yasin Ibrahim, Felix Cohen, Guang Yang &amp; Konstantinos Kamnitsas
+            </div>
+            <div class="publication-venue">ICLR 2026</div>
+            <div class="publication-links">
+              <a href="https://arxiv.org/abs/2503.06717"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Paper: You Point, I Learn: Online Adaptation of Interactive Segmentation Models for Handling Distribution Shifts in Medical Imaging (opens in a new tab)">Paper</a>
+              <a href="https://www.harryanthony.org/docs/ICLR_conference_poster_Wentian_Xu_2026.pdf"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Poster: You Point, I Learn: Online Adaptation of Interactive Segmentation Models for Handling Distribution Shifts in Medical Imaging (opens in a new tab)">Poster</a>
+            </div>
+          </div>
+
+          <!-- DIsoN -->
+          <div class="publication">
+            <div class="publication-title">
+              DIsoN: Decentralized Isolation Networks for Out-of-Distribution Detection in Medical Imaging
+            </div>
+            <div class="publication-authors">
+              Felix Wagner, Pramit Saha, <strong>Harry Anthony</strong>, J. Alison Noble &amp; Konstantinos Kamnitsas
+            </div>
+            <div class="publication-venue">NeurIPS 2025</div>
+            <div class="publication-links">
+              <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/ee4432ad0aa3ab4c6c3dee47b2d541b5-Abstract-Conference.html"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Paper: DIsoN: Decentralized Isolation Networks for Out-of-Distribution Detection in Medical Imaging (opens in a new tab)">Paper</a>
+              <a href="https://github.com/FelixWag/DIsoN"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Code: DIsoN: Decentralized Isolation Networks for Out-of-Distribution Detection in Medical Imaging (opens in a new tab)">Code</a>
+              <a href="https://www.harryanthony.org/docs/Neurips_2025_poster.png"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Poster: DIsoN: Decentralized Isolation Networks for Out-of-Distribution Detection in Medical Imaging (opens in a new tab)">Poster</a>
+            </div>
+          </div>
+
+          <!-- Specialised or Generic? -->
+          <div class="publication">
+            <div class="publication-title">
+              Specialised or Generic? Tokenization Choices for Radiology Language Models
+            </div>
+            <div class="publication-authors">
+              Hermione Warr, Wentian Xu, <strong>Harry Anthony</strong>, Yasin Ibrahim, Daniel R McGowan &amp; Konstantinos Kamnitsas
+            </div>
+            <div class="publication-venue">ELAMI at MICCAI 2025</div>
+            <div class="publication-links">
+              <a href="https://link.springer.com/chapter/10.1007/978-3-032-07502-4_8"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Paper: Specialised or Generic? Tokenization Choices for Radiology Language Models (opens in a new tab)">Paper</a>
+            </div>
+          </div>
+
+          <!-- Evaluating Reliability in Medical DNNs -->
+          <div class="publication">
+            <div class="publication-title">
+              Evaluating Reliability in Medical DNNs: A Critical Analysis of Feature and Confidence-Based OOD Detection
+            </div>
+            <div class="publication-authors">
+              <strong>Harry Anthony</strong> &amp; Konstantinos Kamnitsas
+            </div>
+            <div class="publication-venue">UNSURE at MICCAI 2024</div>
+            <div class="publication-links">
+              <a href="https://link.springer.com/chapter/10.1007/978-3-031-73158-7_15"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Paper: Evaluating Reliability in Medical DNNs: A Critical Analysis of Feature and Confidence-Based OOD Detection (opens in a new tab)">Paper</a>
+              <a href="https://github.com/HarryAnthony/Evaluating_OOD_detection"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Code: Evaluating Reliability in Medical DNNs: A Critical Analysis of Feature and Confidence-Based OOD Detection (opens in a new tab)">Code</a>
+              <a href="https://www.harryanthony.org/docs/MICCAI_Conference_poster_Harry_Anthony_2024.pdf"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Poster: Evaluating Reliability in Medical DNNs: A Critical Analysis of Feature and Confidence-Based OOD Detection (opens in a new tab)">Poster</a>
+              <a href="https://www.youtube.com/watch?v=aLJhQsk4IDY"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Presentation: Evaluating Reliability in Medical DNNs: A Critical Analysis of Feature and Confidence-Based OOD Detection (opens in a new tab)">Presentation</a>
+            </div>
+          </div>
+
+          <!-- Mahalanobis Distance -->
+          <div class="publication">
+            <div class="publication-title">
+              On the Use of Mahalanobis Distance for Out-of-distribution Detection with Neural Networks for Medical Imaging
+            </div>
+            <div class="publication-authors">
+              <strong>Harry Anthony</strong> &amp; Konstantinos Kamnitsas
+            </div>
+            <div class="publication-venue">UNSURE at MICCAI 2023</div>
+            <div class="publication-award">★ Best Paper Award</div>
+            <div class="publication-links">
+              <a href="https://link.springer.com/chapter/10.1007/978-3-031-44336-7_14"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Paper: On the Use of Mahalanobis Distance for Out-of-distribution Detection with Neural Networks for Medical Imaging (opens in a new tab)">Paper</a>
+              <a href="https://github.com/HarryAnthony/Mahalanobis-OOD-detection"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Code: On the Use of Mahalanobis Distance for Out-of-distribution Detection with Neural Networks for Medical Imaging (opens in a new tab)">Code</a>
+              <a href="https://www.harryanthony.org/docs/MICCAI_Conference_poster_Harry_Anthony_2023.pdf"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Poster: On the Use of Mahalanobis Distance for Out-of-distribution Detection with Neural Networks for Medical Imaging (opens in a new tab)">Poster</a>
+              <a href="https://www.youtube.com/watch?v=VxY4IchiaIc"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Presentation: On the Use of Mahalanobis Distance for Out-of-distribution Detection with Neural Networks for Medical Imaging (opens in a new tab)">Presentation</a>
+            </div>
+          </div>
+
+          <!-- Modality Cycles -->
+          <div class="publication">
+            <div class="publication-title">
+              Modality Cycles with Masked Conditional Diffusion for Unsupervised Anomaly Segmentation in MRI
+            </div>
+            <div class="publication-authors">
+              Ziyun Liang, <strong>Harry Anthony</strong>, Felix Wagner &amp; Konstantinos Kamnitsas
+            </div>
+            <div class="publication-venue">MMMI at MICCAI 2023</div>
+            <div class="publication-links">
+              <a href="https://arxiv.org/abs/2308.16150"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Paper: Modality Cycles with Masked Conditional Diffusion for Unsupervised Anomaly Segmentation in MRI (opens in a new tab)">Paper</a>
+              <a href="https://github.com/ZiyunLiang/MMCCD"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Code: Modality Cycles with Masked Conditional Diffusion for Unsupervised Anomaly Segmentation in MRI (opens in a new tab)">Code</a>
+              <a href="https://www.harryanthony.org/docs/MICCAI_Conference_poster_Ziyun_Liang_2023.jpg"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Poster: Modality Cycles with Masked Conditional Diffusion for Unsupervised Anomaly Segmentation in MRI (opens in a new tab)">Poster</a>
+            </div>
+          </div>
+
+        </section>
+      </div>
+
+      <p class="source">
+        <a href="https://ibme.ox.ac.uk/person/harry-anthony/">University of Oxford IBME profile</a>.
+      </p>
+
+    </article>
   </main>
+
   <footer class="site-footer">
     <div class="footer-inner">
       <img class="footer-logo" src="../assets/klaim-logo.png" alt="Kamnitsas Lab for AI in Medicine">
+
       <div>
         <p class="footer-name">Kamnitsas Lab for AI in Medicine (KLAIM)</p>
         <p>Department of Engineering Science, University of Oxford</p>
         <p><a href="mailto:konstantinos.kamnitsas@eng.ox.ac.uk">konstantinos.kamnitsas@eng.ox.ac.uk</a></p>
         <p><a href="https://github.com/klaim-oxford">github.com/klaim-oxford</a></p>
       </div>
+
       <nav class="footer-nav" aria-label="Footer">
         <a href="../index.html">Home</a>
         <a href="../research.html">Research</a>
@@ -76,10 +374,15 @@
         <a href="../news.html">News</a>
         <a href="../join.html">Join Us</a>
       </nav>
-      <p class="footer-note">Information on this site is taken from public University of Oxford and IBME pages, and from the public klaim-oxford GitHub organisation. It is not a substitute for those pages.</p>
+
+      <p class="footer-note">
+        Information on this site is taken from public University of Oxford
+        and IBME pages, and from the public klaim-oxford GitHub organisation.
+        It is not a substitute for those pages.
+      </p>
     </div>
   </footer>
+
   <script src="../js/main.js"></script>
-  
 </body>
 </html>
